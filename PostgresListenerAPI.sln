@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PostgresListenerAPI", "PostgresListenerAPI.csproj", "{5627D556-522E-6ABE-334D-89050258577A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5627D556-522E-6ABE-334D-89050258577A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5627D556-522E-6ABE-334D-89050258577A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5627D556-522E-6ABE-334D-89050258577A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5627D556-522E-6ABE-334D-89050258577A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {89532555-F52D-4F25-A67B-DD7818D10A8E}
+	EndGlobalSection
+EndGlobal
